@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1d4ed8,100:7c3aed&text=Max%20R&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Building%20tools%20for%20the%20web%20%7C%20Linux%20%7C%20Android&descAlignY=58&descSize=18" alt="Max R" width="100%" />
 
-### Kia ora, I'm Max 👋
+### Kia ora, I'm Max
 
 Developer from **New Zealand** who loves coding, Linux, and tinkering with Android.
 I build **MaxTools** — handy web tools that run right in your browser.
@@ -14,7 +14,7 @@ I build **MaxTools** — handy web tools that run right in your browser.
 
 ---
 
-## 🛠️ What I'm building
+## What I'm building
 
 | Project | What it is |
 | --- | --- |
@@ -22,7 +22,7 @@ I build **MaxTools** — handy web tools that run right in your browser.
 | **[maxrtools-downloader](https://github.com/MaxGamingood/maxrtools-downloader)** | Anonymous YouTube downloader backend powering part of MaxTools. Built with Python. |
 | **[maxos-gsi](https://github.com/MaxGamingood/maxos-gsi)** | MaxOS 1.0 — an Android 16 GSI for the LG V60 (timelm). |
 
-## 🧰 Tech I reach for
+## Tech I reach for
 
 <div align="center">
 
@@ -38,12 +38,12 @@ I build **MaxTools** — handy web tools that run right in your browser.
 
 </div>
 
-## 🌱 Currently
+## Currently
 
-- 🚀 Shipping new tools and updates to **MaxTools**
-- 📱 Experimenting with Android ROMs and GSIs
-- 🐧 Living in Linux and automating the boring stuff
-- ♟️ Solving Chess.com puzzles between builds
+- Shipping new tools and updates to **MaxTools**
+- Experimenting with Android ROMs and GSIs
+- Living in Linux and automating the boring stuff
+- Solving Chess.com puzzles between builds
 
 ---
 
