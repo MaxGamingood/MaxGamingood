@@ -5,7 +5,7 @@
 ### Kia ora, I'm Max
 
 Developer from **New Zealand** who loves coding, Linux, and tinkering with Android.
-I build **MaxTools** — handy web tools that run right in your browser.
+I build **MaxTools** web tools that run right in your browser.
 
 [![MaxTools](https://img.shields.io/badge/MaxTools-Visit%20the%20site-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maxrtools.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-MaxGamingood-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MaxGamingood)
@@ -49,7 +49,9 @@ I build **MaxTools** — handy web tools that run right in your browser.
 
 <div align="center">
 
-*Thanks for stopping by — check out [MaxTools](https://maxrtools.pages.dev) and say hi!*
+*Thanks for stopping by, check out [MaxTools](https://maxrtools.pages.dev) and say hi!*
+
+(No AI)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7c3aed,50:1d4ed8,100:0f172a&section=footer" alt="" width="100%" />
 
