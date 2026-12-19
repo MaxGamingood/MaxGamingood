@@ -20,7 +20,7 @@ I build **MaxTools** — handy web tools that run right in your browser.
 | --- | --- |
 | **[MaxTools](https://maxrtools.pages.dev)** | A growing collection of fast, free web tools — no installs, no fuss. |
 | **[maxrtools-downloader](https://github.com/MaxGamingood/maxrtools-downloader)** | Anonymous YouTube downloader backend powering part of MaxTools. Built with Python. |
-| **[maxos-gsi](https://github.com/MaxGamingood/maxos-gsi)** | MaxOS 1.0 — an Android 16 GSI for the LG V60 (timelm). |
+| **[maxos-gsi](https://github.com/MaxGamingood/maxos-gsi)** | MaxOS 1.0 — an Android 16 GSI for the LG V60 (timelm). **Deprecated — I no longer work on it.** |
 
 ## Tech I reach for
 
